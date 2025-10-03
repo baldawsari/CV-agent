@@ -1,0 +1,150 @@
+/* Minimal CV Template - Ultra-Clean Design */
+
+@page {
+  size: letter;
+  margin: 1.25in 1in;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12pt;
+  line-height: 1.8;
+  color: #000000;
+  max-width: 8.5in;
+}
+
+/* Header - Name */
+h1 {
+  font-size: 26pt;
+  font-weight: normal;
+  color: #000000;
+  margin-bottom: 0.5em;
+  margin-top: 0;
+  text-align: center;
+}
+
+/* Section Headings */
+h2 {
+  font-size: 14pt;
+  font-weight: normal;
+  color: #000000;
+  margin-top: 2em;
+  margin-bottom: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* Subsection Headings */
+h3 {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #000000;
+  margin-top: 1em;
+  margin-bottom: 0.4em;
+}
+
+/* Company/Institution */
+h4 {
+  font-size: 12pt;
+  font-weight: normal;
+  font-style: italic;
+  color: #000000;
+  margin-top: 0.3em;
+  margin-bottom: 0.4em;
+}
+
+/* Paragraphs */
+p {
+  margin-top: 0.5em;
+  margin-bottom: 0.8em;
+  text-align: justify;
+}
+
+/* Lists */
+ul {
+  margin-top: 0.5em;
+  margin-bottom: 0.8em;
+  padding-left: 2em;
+  list-style-type: none;
+}
+
+li {
+  margin-bottom: 0.4em;
+  line-height: 1.6;
+}
+
+li:before {
+  content: "—";
+  margin-right: 0.5em;
+}
+
+/* Strong/Bold */
+strong, b {
+  font-weight: bold;
+}
+
+/* Emphasis */
+em, i {
+  font-style: italic;
+}
+
+/* Links - minimal decoration */
+a {
+  color: #000000;
+  text-decoration: none;
+}
+
+/* Code */
+code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 11pt;
+}
+
+/* Tables - simple lines only */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+th {
+  font-weight: normal;
+  padding: 0.5em;
+  text-align: left;
+  border-bottom: 1px solid #000000;
+}
+
+td {
+  padding: 0.5em;
+  border-bottom: 1px solid #E0E0E0;
+}
+
+/* Contact info */
+.contact-info {
+  font-size: 11pt;
+  margin-bottom: 1.5em;
+  text-align: center;
+}
+
+/* Date ranges */
+.date-range {
+  font-size: 11pt;
+  font-style: italic;
+}
+
+/* Page breaks */
+h2, h3 {
+  page-break-after: avoid;
+}
+
+ul, ol {
+  page-break-inside: avoid;
+}
+
+/* No decorative elements */
+hr {
+  border: none;
+  border-top: 1px solid #000000;
+  margin: 2em 0;
+}

@@ -1,0 +1,184 @@
+/* Technical CV Template - Code-Friendly Design */
+
+@page {
+  size: letter;
+  margin: 0.75in 0.8in;
+}
+
+body {
+  font-family: 'Roboto', 'Ubuntu', sans-serif;
+  font-size: 10pt;
+  line-height: 1.5;
+  color: #000000;
+  max-width: 8.5in;
+}
+
+/* Header - Name */
+h1 {
+  font-family: 'Courier New', 'Consolas', monospace;
+  font-size: 24pt;
+  font-weight: bold;
+  color: #212121;
+  margin-bottom: 0.3em;
+  margin-top: 0;
+  border-bottom: 3px double #00796B;
+  padding-bottom: 0.3em;
+}
+
+/* Section Headings */
+h2 {
+  font-family: 'Courier New', 'Consolas', monospace;
+  font-size: 13pt;
+  font-weight: bold;
+  color: #212121;
+  margin-top: 1.3em;
+  margin-bottom: 0.5em;
+  background-color: #E0F2F1;
+  padding: 0.3em 0.5em;
+  border-left: 4px solid #00796B;
+}
+
+/* Subsection Headings */
+h3 {
+  font-size: 11pt;
+  font-weight: bold;
+  color: #424242;
+  margin-top: 0.7em;
+  margin-bottom: 0.3em;
+  font-family: 'Courier New', 'Consolas', monospace;
+}
+
+/* Company/Institution */
+h4 {
+  font-size: 10pt;
+  font-weight: normal;
+  color: #00796B;
+  margin-top: 0.2em;
+  margin-bottom: 0.3em;
+}
+
+/* Paragraphs */
+p {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+}
+
+/* Lists */
+ul {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+  padding-left: 1.5em;
+  list-style-type: square;
+}
+
+li {
+  margin-bottom: 0.25em;
+  line-height: 1.4;
+}
+
+li::marker {
+  color: #00796B;
+}
+
+/* Nested lists */
+ul ul {
+  list-style-type: circle;
+  margin-left: 1em;
+}
+
+/* Strong/Bold */
+strong, b {
+  font-weight: bold;
+  color: #212121;
+}
+
+/* Emphasis */
+em, i {
+  font-style: italic;
+}
+
+/* Links */
+a {
+  color: #00796B;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+}
+
+/* Code blocks - prominent in technical template */
+code {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 9pt;
+  background-color: #263238;
+  color: #AED581;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+
+pre {
+  background-color: #263238;
+  color: #AED581;
+  padding: 0.8em;
+  border-left: 4px solid #00796B;
+  overflow-x: auto;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 9pt;
+  line-height: 1.4;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* Tables - technical data friendly */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5em 0;
+  font-family: 'Courier New', 'Consolas', monospace;
+  font-size: 9pt;
+}
+
+th {
+  background-color: #E0F2F1;
+  font-weight: bold;
+  padding: 0.4em;
+  text-align: left;
+  border: 1px solid #B2DFDB;
+}
+
+td {
+  padding: 0.4em;
+  border: 1px solid #E0F2F1;
+}
+
+/* Contact info */
+.contact-info {
+  font-family: 'Courier New', 'Consolas', monospace;
+  font-size: 9pt;
+  color: #424242;
+  margin-bottom: 1em;
+}
+
+/* Skills - inline code style */
+.skills code {
+  margin-right: 0.5em;
+  display: inline-block;
+  margin-bottom: 0.3em;
+}
+
+/* Date ranges */
+.date-range {
+  font-size: 9pt;
+  color: #757575;
+  font-family: 'Courier New', monospace;
+}
+
+/* Page breaks */
+h2, h3 {
+  page-break-after: avoid;
+}
+
+ul, ol, pre {
+  page-break-inside: avoid;
+}

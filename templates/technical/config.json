@@ -1,0 +1,21 @@
+{
+  "name": "Technical",
+  "description": "Code-friendly design optimized for technical roles with monospace elements",
+  "font_family": "'Roboto', 'Ubuntu', sans-serif",
+  "font_size": 10,
+  "margins": {
+    "top": "0.75in",
+    "bottom": "0.75in",
+    "left": "0.8in",
+    "right": "0.8in"
+  },
+  "colors": {
+    "heading": "#212121",
+    "subheading": "#424242",
+    "body": "#000000",
+    "accent": "#00796B"
+  },
+  "ats_optimized": true,
+  "supports_icons": false,
+  "line_height": 1.5
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Modern",
+  "description": "Contemporary design with subtle colors and modern typography",
+  "font_family": "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
+  "font_size": 11,
+  "margins": {
+    "top": "0.75in",
+    "bottom": "0.75in",
+    "left": "0.75in",
+    "right": "0.75in"
+  },
+  "colors": {
+    "heading": "#1A1A2E",
+    "subheading": "#16213E",
+    "body": "#0F0F0F",
+    "accent": "#0F4C75"
+  },
+  "ats_optimized": true,
+  "supports_icons": false,
+  "line_height": 1.6
+}

@@ -1,0 +1,165 @@
+/* Professional CV Template - ATS Optimized */
+
+@page {
+  size: letter;
+  margin: 1in 0.75in;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #000000;
+  max-width: 8.5in;
+}
+
+/* Header - Name and Contact */
+h1 {
+  font-size: 22pt;
+  font-weight: bold;
+  color: #2C3E50;
+  margin-bottom: 0.3em;
+  margin-top: 0;
+  border-bottom: 2px solid #3498DB;
+  padding-bottom: 0.2em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Section Headings */
+h2 {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #2C3E50;
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #BDC3C7;
+  padding-bottom: 0.2em;
+}
+
+/* Subsection Headings (Job Titles, etc) */
+h3 {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #34495E;
+  margin-top: 0.8em;
+  margin-bottom: 0.3em;
+}
+
+/* Company/Institution Names */
+h4 {
+  font-size: 11pt;
+  font-weight: normal;
+  font-style: italic;
+  color: #7F8C8D;
+  margin-top: 0.2em;
+  margin-bottom: 0.3em;
+}
+
+/* Paragraphs */
+p {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+  text-align: justify;
+}
+
+/* Lists - ATS friendly simple bullets */
+ul {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.25em;
+  line-height: 1.4;
+}
+
+/* Strong/Bold */
+strong, b {
+  font-weight: bold;
+  color: #2C3E50;
+}
+
+/* Emphasis/Italic */
+em, i {
+  font-style: italic;
+}
+
+/* Links - keep simple for ATS */
+a {
+  color: #3498DB;
+  text-decoration: none;
+}
+
+/* Code/Technical elements */
+code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 10pt;
+  background-color: #ECF0F1;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* Tables - simple, ATS friendly */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5em 0;
+}
+
+th {
+  background-color: #ECF0F1;
+  font-weight: bold;
+  padding: 0.3em;
+  text-align: left;
+  border-bottom: 2px solid #BDC3C7;
+}
+
+td {
+  padding: 0.3em;
+  border-bottom: 1px solid #ECF0F1;
+}
+
+/* No columns, images, or complex layouts for ATS */
+.no-columns {
+  column-count: 1 !important;
+}
+
+/* Contact info */
+.contact-info {
+  font-size: 10pt;
+  color: #7F8C8D;
+  margin-bottom: 1em;
+}
+
+/* Date ranges */
+.date-range {
+  font-size: 10pt;
+  color: #95A5A6;
+  font-style: italic;
+}
+
+/* Skills section */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}
+
+.skill-item {
+  background-color: #ECF0F1;
+  padding: 0.2em 0.5em;
+  border-radius: 3px;
+  font-size: 10pt;
+}
+
+/* Avoid page breaks inside important sections */
+h2, h3 {
+  page-break-after: avoid;
+}
+
+ul, ol {
+  page-break-inside: avoid;
+}

@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+.tox/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# API Keys (CRITICAL - never commit these!)
+*api_key*
+*API_KEY*
+
+# Generated CV outputs
+*.pdf
+*.docx
+output/
+optimized_cv*.md
+*_cv.md
+
+# Personal CVs and job descriptions (exclude user data)
+Resume.pdf
+resume.pdf
+CV.pdf
+cv.pdf
+job_des.txt
+job_description.txt
+*.resume.*
+
+# Version storage (contains user data)
+cv_versions/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+.cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Claude Code
+.claude/
+
+# Backup files
+*.backup
+*_backup.*

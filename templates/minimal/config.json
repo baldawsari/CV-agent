@@ -1,0 +1,21 @@
+{
+  "name": "Minimal",
+  "description": "Ultra-clean design with maximum whitespace and minimal styling",
+  "font_family": "'Times New Roman', Times, serif",
+  "font_size": 12,
+  "margins": {
+    "top": "1.25in",
+    "bottom": "1.25in",
+    "left": "1in",
+    "right": "1in"
+  },
+  "colors": {
+    "heading": "#000000",
+    "subheading": "#000000",
+    "body": "#000000",
+    "accent": "#000000"
+  },
+  "ats_optimized": true,
+  "supports_icons": false,
+  "line_height": 1.8
+}
